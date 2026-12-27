@@ -1,24 +1,20 @@
-Readme · MD
-# Hi, I'm Thorben Che Koch
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Hi, I'm Thorben. I build things that learn and move. A drawing of my robotic hand is on the right.">
+</picture>
 
-I am currently a student at a gymnasium in Switzerland and fascinated with maschine learning!
- 
-I build things with Python, 3D printer and embeeded systems. Most of my time goes into machine learning and CAD.
+I'm a gymnasium student in Switzerland. I train small machine learning models and like it most when they end up controlling something I designed and 3D printed myself.
 
-<img width="478" height="377" alt="image" src="https://github.com/user-attachments/assets/7c401d2d-1ae4-47a5-bf05-af74a0dfb8e4" />
+## Gesture Mirror
 
-## What I'm working on
- 
-### GESTURE MIRROR
-I am building a robotic hand that mirrors the gesture that my PyTorch model classifies. It uses an open-source hand landmark recognition model but later I will try to build my own model for that too!
- 
-### RECYCL IT! (ZentralHack 2026)
-My first hackathon: 24 hours, teams formed on the spot. Our team came up with a non-profit app that turns recycling into a game. You scan a product's barcode, find the nearest place to recycle it, see more sustainable alternatives and collect badges along the way. I took the place of the leader and the full-stack dev!
+<img src="assets/gesture-mirror.gif" width="560" alt="I open and close my hand in front of the camera and the 3D printed robotic hand next to it does the same">
 
-## Tools I use
- 
-Python, pandas, NumPy and matplotlib for data work. PyTorch for models. SQL at a basic level. Onshape and a 3D printer for hardware.
- 
-## Next up
- 
-I'm joining the ETH Math Youth Academy, I am living out the passion for math that I have. Also joining other hackathons and right now participating in the Hackatime Fallen challenge.
+A robotic hand that copies the gesture you make in front of a camera, using my own PyTorch model and an ESP32. I showed it at Maker Faire Shenzhen in 2026. [Code and CAD](https://github.com/Toaster-lab/GestureMirror) · [Demo video](https://youtu.be/GfjKDE8pJyQ)
+
+## Also
+
+- [k-means explorable](https://kmeans-explorable-web.vercel.app/): k-means clustering explained with seals and zookeepers.
+- [SpotOn](https://github.com/Toaster-lab/SpotOn): health monitoring for female astronauts, made by a team of four at NASA Space Apps. Won the local award for Most Innovative Idea.
+- [OddBeat](https://github.com/Toaster-lab/OddBeat): finding unusual heartbeats in ECG data. Just started.
+
+I mostly use Python, PyTorch, pandas, C++ on ESP32, and Onshape. Find me on [LinkedIn](https://www.linkedin.com/in/thorben-che-koch-58b194386).
